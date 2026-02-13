@@ -1,0 +1,25 @@
+torch>=1.10.0
+torchvision>=0.11.0
+numpy
+pillow
+matplotlib
+pytorch-ssim
+scipy
+# TODO: Update with exact module version
+numpy
+torch>=1.7
+opencv_python
+loguru
+tqdm
+torchvision
+thop
+ninja
+tabulate
+psutil
+tensorboard
+
+# verified versions
+# pycocotools corresponds to https://github.com/ppwwyyxx/cocoapi
+pycocotools>=2.0.2
+onnx>=1.13.0
+
